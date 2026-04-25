@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#daf0e0"/><stop offset="1" stop-color="#bcd6c5"/></linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#bg)"/>
+  <circle cx="40" cy="40" r="32" fill="#fff" opacity=".4"/>
+  <rect x="32" y="22" width="256" height="138" rx="6" fill="#ffffff"/>
+  <rect x="32" y="22" width="256" height="22" rx="6" fill="#1a8060"/>
+  <text x="42" y="37" font-family="Segoe UI" font-size="10" font-weight="700" fill="#fff">HAFTALIK ÇALIŞMA PLANI</text>
+  <g transform="translate(40,52)">
+    <rect width="240" height="100" fill="none" stroke="#cdd9ea"/>
+    <rect width="240" height="16" fill="#e1f0e8"/>
+    <line x1="40"  y1="0" x2="40"  y2="100" stroke="#cdd9ea"/>
+    <line x1="80"  y1="0" x2="80"  y2="100" stroke="#cdd9ea"/>
+    <line x1="120" y1="0" x2="120" y2="100" stroke="#cdd9ea"/>
+    <line x1="160" y1="0" x2="160" y2="100" stroke="#cdd9ea"/>
+    <line x1="200" y1="0" x2="200" y2="100" stroke="#cdd9ea"/>
+    <line x1="0" y1="42" x2="240" y2="42" stroke="#cdd9ea"/>
+    <line x1="0" y1="68" x2="240" y2="68" stroke="#cdd9ea"/>
+    <g font-family="Segoe UI" font-size="7" font-weight="700" fill="#1a8060" text-anchor="middle">
+      <text x="20" y="11">Saat</text>
+      <text x="60" y="11">Pzt</text>
+      <text x="100" y="11">Sal</text>
+      <text x="140" y="11">Çar</text>
+      <text x="180" y="11">Per</text>
+      <text x="220" y="11">Cum</text>
+    </g>
+    <text x="20" y="34" font-family="Segoe UI" font-size="7" fill="#36474f" text-anchor="middle">09:00</text>
+    <rect x="44"  y="22" width="32" height="14" rx="2" fill="#cfe2ff"/>
+    <rect x="84"  y="22" width="32" height="14" rx="2" fill="#fde2cf"/>
+    <rect x="124" y="22" width="32" height="14" rx="2" fill="#d8efd8"/>
+    <rect x="164" y="22" width="32" height="14" rx="2" fill="#fde2cf"/>
+    <rect x="204" y="22" width="32" height="14" rx="2" fill="#cfe2ff"/>
+    <text x="20" y="60" font-family="Segoe UI" font-size="7" fill="#36474f" text-anchor="middle">11:00</text>
+    <rect x="84"  y="50" width="32" height="14" rx="2" fill="#fde2cf"/>
+    <rect x="164" y="50" width="32" height="14" rx="2" fill="#d8efd8"/>
+    <text x="20" y="88" font-family="Segoe UI" font-size="7" fill="#36474f" text-anchor="middle">14:00</text>
+    <rect x="44"  y="76" width="148" height="14" rx="2" fill="#1a8060"/>
+    <text x="118" y="86" font-family="Segoe UI" font-size="7" font-weight="700" fill="#fff" text-anchor="middle">DERİN ÇALIŞMA</text>
+    <rect x="204" y="76" width="32" height="14" rx="2" fill="#cfe2ff"/>
+  </g>
+</svg>

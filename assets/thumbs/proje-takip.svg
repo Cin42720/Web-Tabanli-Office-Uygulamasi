@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dceee2"/><stop offset="1" stop-color="#9bc7a6"/></linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#bg)"/>
+  <rect x="32" y="22" width="256" height="138" rx="6" fill="#ffffff"/>
+  <rect x="32" y="22" width="256" height="20" rx="6" fill="#1a8060"/>
+  <text x="42" y="36" font-family="Segoe UI" font-size="10" font-weight="700" fill="#fff">PROJE TAKİP — Q2</text>
+  <g transform="translate(42,52)">
+    <line x1="60" y1="0" x2="60" y2="100" stroke="#cdd9ea" stroke-dasharray="2 2"/>
+    <line x1="120" y1="0" x2="120" y2="100" stroke="#cdd9ea" stroke-dasharray="2 2"/>
+    <line x1="180" y1="0" x2="180" y2="100" stroke="#cdd9ea" stroke-dasharray="2 2"/>
+    <line x1="240" y1="0" x2="240" y2="100" stroke="#cdd9ea" stroke-dasharray="2 2"/>
+    <text x="60"  y="-2" font-family="Segoe UI" font-size="6" fill="#7d8a93">May 1</text>
+    <text x="120" y="-2" font-family="Segoe UI" font-size="6" fill="#7d8a93">May 8</text>
+    <text x="180" y="-2" font-family="Segoe UI" font-size="6" fill="#7d8a93">May 15</text>
+    <text x="240" y="-2" font-family="Segoe UI" font-size="6" fill="#7d8a93">May 22</text>
+    <text x="0" y="14" font-family="Segoe UI" font-size="8" font-weight="700" fill="#36474f">Araştırma</text>
+    <rect x="60" y="6" width="40" height="12" rx="2" fill="#1a8060"/>
+    <text x="0" y="34" font-family="Segoe UI" font-size="8" font-weight="700" fill="#36474f">Tasarım</text>
+    <rect x="100" y="26" width="60" height="12" rx="2" fill="#e8b647"/>
+    <rect x="100" y="26" width="40" height="12" rx="2" fill="#d6970d" opacity=".7"/>
+    <text x="0" y="54" font-family="Segoe UI" font-size="8" font-weight="700" fill="#36474f">Geliştirme</text>
+    <rect x="160" y="46" width="80" height="12" rx="2" fill="#cdd9ea"/>
+    <text x="0" y="74" font-family="Segoe UI" font-size="8" font-weight="700" fill="#36474f">Test</text>
+    <rect x="200" y="66" width="40" height="12" rx="2" fill="#cdd9ea"/>
+    <text x="0" y="94" font-family="Segoe UI" font-size="8" font-weight="700" fill="#36474f">Yayın</text>
+    <rect x="240" y="86" width="20" height="12" rx="2" fill="#d04423" opacity=".4"/>
+    <line x1="200" y1="-4" x2="200" y2="104" stroke="#d04423" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <text x="190" y="-6" font-family="Segoe UI" font-size="6" font-weight="700" fill="#d04423">Bugün</text>
+  </g>
+</svg>

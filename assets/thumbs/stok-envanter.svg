@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcecde"/><stop offset="1" stop-color="#a3c8a8"/></linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#bg)"/>
+  <rect x="36" y="22" width="248" height="138" rx="6" fill="#ffffff"/>
+  <rect x="36" y="22" width="248" height="22" rx="6" fill="#1a8060"/>
+  <text x="46" y="37" font-family="Segoe UI" font-size="10" font-weight="700" fill="#fff">STOK VE ENVANTER</text>
+  <g transform="translate(50,58)">
+    <rect width="220" height="16" fill="#e1f0e8"/>
+    <text x="6" y="11" font-family="Segoe UI" font-size="7" font-weight="700" fill="#1a8060">SKU</text>
+    <text x="50" y="11" font-family="Segoe UI" font-size="7" font-weight="700" fill="#1a8060">ÜRÜN</text>
+    <text x="120" y="11" font-family="Segoe UI" font-size="7" font-weight="700" fill="#1a8060">KATEGORİ</text>
+    <text x="172" y="11" font-family="Segoe UI" font-size="7" font-weight="700" fill="#1a8060">STOK</text>
+    <text x="200" y="11" font-family="Segoe UI" font-size="7" font-weight="700" fill="#1a8060">DEĞER</text>
+  </g>
+  <g font-family="Segoe UI" font-size="8" fill="#36474f">
+    <rect x="50" y="76" width="220" height="14" fill="#fff"/>
+    <text x="56" y="86">MGM-001</text>
+    <rect x="92" y="80" width="9" height="6" fill="#a17b4c"/>
+    <rect x="91" y="79" width="11" height="2" fill="#7c5832"/>
+    <text x="106" y="86">Defter</text>
+    <text x="172" y="86" fill="#1a8060" font-weight="700">42</text>
+    <text x="200" y="86">3.570 ₺</text>
+    <rect x="50" y="92" width="220" height="14" fill="#f9fbfa"/>
+    <text x="56" y="102">MGM-014</text>
+    <rect x="92" y="96" width="9" height="6" fill="#a17b4c"/>
+    <rect x="91" y="95" width="11" height="2" fill="#7c5832"/>
+    <text x="106" y="102">Kalem Seti</text>
+    <text x="172" y="102" fill="#1a8060" font-weight="700">120</text>
+    <text x="200" y="102">3.840 ₺</text>
+    <rect x="50" y="108" width="220" height="14" fill="#fff"/>
+    <text x="56" y="118">MGM-032</text>
+    <rect x="92" y="112" width="9" height="6" fill="#a17b4c"/>
+    <rect x="91" y="111" width="11" height="2" fill="#7c5832"/>
+    <text x="106" y="118">Sunum Kumandası</text>
+    <text x="172" y="118" fill="#d04423" font-weight="700">8</text>
+    <text x="200" y="118">5.200 ₺</text>
+  </g>
+  <g transform="translate(232,134)" opacity=".18">
+    <rect width="32" height="20" fill="#7c5832"/>
+    <rect width="32" height="3" fill="#5b3d04"/>
+    <line x1="16" y1="0" x2="16" y2="20" stroke="#5b3d04"/>
+  </g>
+  <text x="50" y="148" font-family="Segoe UI" font-size="8" font-weight="700" fill="#1a8060">TOPLAM DEĞER:</text>
+  <text x="120" y="148" font-family="Segoe UI" font-size="9" font-weight="700" fill="#36474f">12.610 ₺</text>
+</svg>

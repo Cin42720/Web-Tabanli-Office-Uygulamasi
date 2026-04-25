@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbe7f8"/><stop offset="1" stop-color="#aec5e3"/></linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#bg)"/>
+  <circle cx="280" cy="36" r="48" fill="#ffffff" opacity=".35"/>
+  <circle cx="40"  cy="160" r="28" fill="#2b579a" opacity=".18"/>
+  <rect x="50" y="22" width="170" height="140" rx="6" fill="#ffffff"/>
+  <rect x="50" y="22" width="170" height="14" rx="6" fill="#2b579a"/>
+  <rect x="60" y="27" width="60" height="4" rx="1" fill="#fff"/>
+  <text x="60" y="55" font-family="Segoe UI, sans-serif" font-size="9" font-weight="700" fill="#2b579a">GÜNDEM</text>
+  <circle cx="62" cy="68" r="2.2" fill="#2b579a"/><rect x="68" y="65" width="120" height="4" rx="1" fill="#cdd9ea"/>
+  <circle cx="62" cy="80" r="2.2" fill="#2b579a"/><rect x="68" y="77" width="100" height="4" rx="1" fill="#cdd9ea"/>
+  <circle cx="62" cy="92" r="2.2" fill="#2b579a"/><rect x="68" y="89" width="135" height="4" rx="1" fill="#cdd9ea"/>
+  <rect x="60" y="108" width="150" height="44" rx="3" stroke="#2b579a" stroke-width="1" fill="none"/>
+  <line x1="60" y1="121" x2="210" y2="121" stroke="#2b579a"/>
+  <line x1="110" y1="108" x2="110" y2="152" stroke="#2b579a" stroke-opacity=".5"/>
+  <line x1="160" y1="108" x2="160" y2="152" stroke="#2b579a" stroke-opacity=".5"/>
+  <rect x="65" y="113" width="36" height="4" fill="#2b579a"/>
+  <rect x="115" y="113" width="36" height="4" fill="#2b579a"/>
+  <rect x="165" y="113" width="36" height="4" fill="#2b579a"/>
+  <rect x="65" y="128" width="30" height="3" fill="#cdd9ea"/>
+  <rect x="115" y="128" width="30" height="3" fill="#cdd9ea"/>
+  <rect x="165" y="128" width="30" height="3" fill="#cdd9ea"/>
+  <rect x="65" y="138" width="34" height="3" fill="#cdd9ea"/>
+  <rect x="115" y="138" width="34" height="3" fill="#cdd9ea"/>
+  <rect x="165" y="138" width="34" height="3" fill="#cdd9ea"/>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8f0e2"/><stop offset="1" stop-color="#a5d4b9"/></linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#bg)"/>
+  <circle cx="280" cy="40" r="42" fill="#fff" opacity=".35"/>
+  <rect x="36" y="22" width="248" height="138" rx="6" fill="#ffffff"/>
+  <rect x="36" y="22" width="248" height="22" rx="6" fill="#1a8060"/>
+  <text x="46" y="37" font-family="Segoe UI" font-size="10" font-weight="700" fill="#fff">ÇALIŞAN İZİN TAKİBİ</text>
+  <rect x="46" y="52" width="228" height="14" fill="#e1f0e8"/>
+  <text x="50" y="62" font-family="Segoe UI" font-size="8" font-weight="700" fill="#1a8060">Çalışan</text>
+  <text x="120" y="62" font-family="Segoe UI" font-size="8" font-weight="700" fill="#1a8060">Yıllık</text>
+  <text x="160" y="62" font-family="Segoe UI" font-size="8" font-weight="700" fill="#1a8060">Kullanılan</text>
+  <text x="220" y="62" font-family="Segoe UI" font-size="8" font-weight="700" fill="#1a8060">Kalan</text>
+  <g font-family="Segoe UI" font-size="8" fill="#36474f">
+    <text x="50" y="80">Ayşe Y.</text>
+    <rect x="120" y="74" width="32" height="6" fill="#cdd9ea"/>
+    <rect x="120" y="74" width="22" height="6" fill="#1a8060"/>
+    <rect x="160" y="74" width="42" height="6" fill="#cdd9ea"/>
+    <rect x="160" y="74" width="15" height="6" fill="#e8b647"/>
+    <rect x="220" y="74" width="40" height="6" fill="#cdd9ea"/>
+    <rect x="220" y="74" width="26" height="6" fill="#1a8060"/>
+    <text x="50" y="98">Mehmet D.</text>
+    <rect x="120" y="92" width="32" height="6" fill="#cdd9ea"/>
+    <rect x="120" y="92" width="32" height="6" fill="#1a8060"/>
+    <rect x="160" y="92" width="42" height="6" fill="#cdd9ea"/>
+    <rect x="160" y="92" width="9"  height="6" fill="#e8b647"/>
+    <rect x="220" y="92" width="40" height="6" fill="#cdd9ea"/>
+    <rect x="220" y="92" width="34" height="6" fill="#1a8060"/>
+    <text x="50" y="116">Zeynep K.</text>
+    <rect x="120" y="110" width="32" height="6" fill="#cdd9ea"/>
+    <rect x="120" y="110" width="28" height="6" fill="#1a8060"/>
+    <rect x="160" y="110" width="42" height="6" fill="#cdd9ea"/>
+    <rect x="160" y="110" width="30" height="6" fill="#d04423"/>
+    <rect x="220" y="110" width="40" height="6" fill="#cdd9ea"/>
+    <rect x="220" y="110" width="12" height="6" fill="#1a8060"/>
+    <text x="50" y="134">Ali Ç.</text>
+    <rect x="120" y="128" width="32" height="6" fill="#cdd9ea"/>
+    <rect x="120" y="128" width="20" height="6" fill="#1a8060"/>
+    <rect x="160" y="128" width="42" height="6" fill="#cdd9ea"/>
+    <rect x="160" y="128" width="0"  height="6" fill="#e8b647"/>
+    <rect x="220" y="128" width="40" height="6" fill="#cdd9ea"/>
+    <rect x="220" y="128" width="40" height="6" fill="#1a8060"/>
+  </g>
+  <line x1="46" y1="142" x2="274" y2="142" stroke="#cdd9ea"/>
+</svg>

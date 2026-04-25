@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fce8d6"/><stop offset="1" stop-color="#f3b890"/></linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#bg)"/>
+  <circle cx="280" cy="40" r="36" fill="#fff" opacity=".4"/>
+  <rect x="40" y="22" width="240" height="138" rx="6" fill="#ffffff"/>
+  <text x="50" y="44" font-family="Segoe UI" font-size="13" font-weight="700" fill="#c34d1c">2026 Hedeflerim</text>
+  <line x1="50" y1="50" x2="170" y2="50" stroke="#d04423" stroke-width="2"/>
+  <g transform="translate(50,62)">
+    <rect width="14" height="14" rx="3" stroke="#1a8060" stroke-width="1.5" fill="#d8efd8"/>
+    <path d="M3 7 L6 10 L11 4" stroke="#1a8060" stroke-width="1.8" fill="none"/>
+    <text x="22" y="10" font-family="Segoe UI" font-size="9" font-weight="700" fill="#1a3329">Her gün 30 dk egzersiz</text>
+    <rect x="22" y="14" width="100" height="4" rx="2" fill="#e7eef4"/>
+    <rect x="22" y="14" width="40" height="4" rx="2" fill="#1a8060"/>
+    <text x="128" y="18" font-family="Segoe UI" font-size="7" fill="#1a8060">40%</text>
+  </g>
+  <g transform="translate(50,90)">
+    <rect width="14" height="14" rx="3" stroke="#cdd9ea" stroke-width="1.5" fill="#fff"/>
+    <text x="22" y="10" font-family="Segoe UI" font-size="9" font-weight="700" fill="#36474f">2 kitap / ay okumak</text>
+    <rect x="22" y="14" width="100" height="4" rx="2" fill="#e7eef4"/>
+    <rect x="22" y="14" width="0"   height="4" rx="2" fill="#1a8060"/>
+    <text x="128" y="18" font-family="Segoe UI" font-size="7" fill="#7d8a93">0%</text>
+  </g>
+  <g transform="translate(50,118)">
+    <rect width="14" height="14" rx="3" stroke="#1a8060" stroke-width="1.5" fill="#d8efd8"/>
+    <path d="M3 7 L6 10 L11 4" stroke="#1a8060" stroke-width="1.8" fill="none"/>
+    <text x="22" y="10" font-family="Segoe UI" font-size="9" font-weight="700" fill="#1a3329">Online kurs bitirmek</text>
+    <rect x="22" y="14" width="100" height="4" rx="2" fill="#e7eef4"/>
+    <rect x="22" y="14" width="65" height="4" rx="2" fill="#1a8060"/>
+    <text x="128" y="18" font-family="Segoe UI" font-size="7" fill="#1a8060">65%</text>
+  </g>
+  <g transform="translate(180,90)">
+    <circle cx="40" cy="35" r="32" stroke="#e7eef4" stroke-width="6" fill="none"/>
+    <circle cx="40" cy="35" r="32" stroke="#d04423" stroke-width="6" fill="none" stroke-dasharray="120" stroke-dashoffset="48" transform="rotate(-90 40 35)"/>
+    <text x="40" y="38" text-anchor="middle" font-family="Segoe UI" font-size="13" font-weight="700" fill="#c34d1c">35%</text>
+    <text x="40" y="50" text-anchor="middle" font-family="Segoe UI" font-size="6" fill="#7d8a93">Yıllık ortalama</text>
+  </g>
+</svg>

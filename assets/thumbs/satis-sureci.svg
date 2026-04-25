@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe1d4"/><stop offset="1" stop-color="#dc7d51"/></linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#bg)"/>
+  <text x="160" y="32" text-anchor="middle" font-family="Segoe UI" font-size="13" font-weight="800" fill="#fff" letter-spacing="2">SATIŞ SÜRECİ</text>
+  <line x1="50" y1="40" x2="270" y2="40" stroke="#fff" opacity=".5"/>
+  <g>
+    <polygon points="40,55 280,55 250,80 70,80" fill="#ffffff" opacity=".95"/>
+    <text x="160" y="73" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#c34d1c">1. KEŞİF — 240 lead</text>
+    <polygon points="70,82 250,82 226,104 94,104" fill="#ffffff" opacity=".88"/>
+    <text x="160" y="97" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#c34d1c">2. İLK TEMAS — 120</text>
+    <polygon points="94,106 226,106 206,128 114,128" fill="#ffffff" opacity=".82"/>
+    <text x="160" y="121" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#c34d1c">3. SUNUM — 60</text>
+    <polygon points="114,130 206,130 188,150 132,150" fill="#ffffff" opacity=".76"/>
+    <text x="160" y="144" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#c34d1c">4. KAPANIŞ — 22</text>
+  </g>
+  <text x="160" y="170" text-anchor="middle" font-family="Segoe UI" font-size="8" fill="#fff">Dönüşüm: 9.2%</text>
+</svg>
